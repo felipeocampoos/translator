@@ -160,7 +160,7 @@ def traducir_docx_bytes(docx_bytes: bytes, max_chars: int) -> bytes:
 st.set_page_config(page_title="Traductor PDF/DOCX → Español", layout="centered")
 st.title("Traductor de PDF / Word (.docx) a Español")
 
-max_chars = st.slider("Tamaño de bloque (caracteres)", 1000, 8000, 3500, 500)
+max_chars = 3500
 up = st.file_uploader("Sube un .pdf o .docx", type=["pdf", "docx"])
 
 if up:
